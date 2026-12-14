@@ -2,7 +2,5 @@ calc.rak
 calendar.rak
 clock.rak
 doom.rak
-files.rak
-monitor.rak
 notes.rak
 wikipedia.rak
